@@ -15,4 +15,4 @@ spotify-rs = "0.4.1"
 axum = "0.8.9"
 
 [patch.crates-io]
-spotify-rs = { path = "../GitHub/spotify-rs/spotify-rs"}
+spotify-rs = { git = "https://github.com/MonkaKokosowa/spotify-rs", branch = "main" }

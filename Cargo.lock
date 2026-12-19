@@ -2942,6 +2942,7 @@ dependencies = [
 [[package]]
 name = "spotify-rs"
 version = "0.4.1"
+source = "git+https://github.com/MonkaKokosowa/spotify-rs?branch=main#33053122100de4c96f89d45ff3102246d6ebe212"
 dependencies = [
  "base64 0.21.7",
  "chrono",
@@ -2961,6 +2962,7 @@ dependencies = [
 [[package]]
 name = "spotify-rs-macros"
 version = "0.1.0"
+source = "git+https://github.com/MonkaKokosowa/spotify-rs?branch=main#33053122100de4c96f89d45ff3102246d6ebe212"
 dependencies = [
  "proc-macro2",
  "quote",
