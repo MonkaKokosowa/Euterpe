@@ -1,0 +1,11 @@
+/target
+.env
+backing_track.wav
+downloads/
+models/
+output/
+bs_roformer_ep317.onnx
+lead_vocals.wav
+output.mp3
+Queen - Don't Stop Me Now - ...Revisited.mp3
+rustypipe_cache.json
